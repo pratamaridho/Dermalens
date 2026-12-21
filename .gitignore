@@ -1,0 +1,38 @@
+# Bobot model dan dataset (besar, diunduh terpisah)
+*.pt
+*.onnx
+*.tflite
+*.task
+*.h5
+*.keras
+*.npy
+model/datasets/
+model/checkpoints/
+model/runs/
+model/exports/
+model/results/
+
+# Rahasia
+.env
+*.jks
+*.keystore
+key.properties
+local.properties
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+
+# Flutter dan Android
+.dart_tool/
+build/
+.gradle/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
