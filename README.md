@@ -117,6 +117,16 @@ tambahkan secret `ROBOFLOW_API_KEY` untuk mengunduh dataset.
 
 ---
 
+## Keterbatasan
+
+- **Akurasi masih terbatas.** mAP@0.5 model final 0,3779 pada 9 kelas, jadi masih ada lesi yang terlewat atau salah dikenali.
+- **Dataset kecil.** Hanya 217 citra wajah, sehingga hasil pada kondisi foto lain belum tentu sama.
+- **Kelas nodul belum teratasi.** Empat upaya perbaikan (E6-E9) tidak ada yang diadopsi.
+- **Angka berasal dari satu seed.** Eksperimen multi-seed (E15) belum dijalankan.
+- **GAGS hanya untuk wajah.** Skor dihitung dari lima zona wajah, tanpa dada dan punggung.
+
+---
+
 ## Sumber Dataset
 
 AcneSCU, lisensi CC BY 4.0, dengan anotasi dari enam dokter kulit. Gambar dataset
